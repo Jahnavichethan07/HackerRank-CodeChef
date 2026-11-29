@@ -1,0 +1,14 @@
+#include <iostream.h>
+using namespace std;
+int main()
+{
+    int num1,num2,t;
+    cout<<"Enter two numbers (before swapping):"<<endl;
+    cin>>num1>>num2;
+    t=num1;
+    num1=num2;
+    num2=t;
+    cout<<"The two numbers (After swapping):"<<endl<<num1<<" "<<num2<<endl;
+    std::cin.get();
+}
+  
